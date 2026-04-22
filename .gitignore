@@ -1,0 +1,33 @@
+.vscode/
+
+# Executables
+*.exe
+*.out
+*.app
+
+# CMake build directories
+build/
+build-*/
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+cmake_install.cmake
+Makefile
+
+# Compiled Object files
+*.o
+*.obj
+*.slo
+*.lo
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Static and Dynamic Libraries
+*.lib
+*.a
+*.dll
+*.so
+*.so.*
+*.dylib
